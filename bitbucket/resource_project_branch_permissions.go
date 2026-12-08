@@ -95,7 +95,7 @@ func resourceBranchPermissions() *schema.Resource {
 				Type:         schema.TypeString,
 				Required:     true,
 				ForceNew:     true,
-				ValidateFunc: validation.StringInSlice([]string{"pull-request-only", "fast-forward-only", "no-deletes", "read-only"}, false),
+				ValidateFunc: validation.StringInSlice([]string{"pull-request-only", "fast-forward-only", "no-deletes", "read-only", "no-creates"}, false),
 			},
 			"exception_users": {
 				Type:     schema.TypeList,
